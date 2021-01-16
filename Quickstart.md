@@ -1,6 +1,6 @@
-## Little Sound Dj Quickstart
+## LSDj Quickstart
 
-Cheat sheet for the absolute LSDj beginner. [Full manual here.](https://www.littlesounddj.com/lsd/latest/documentation/)
+Crash course for the absolute LSDj beginner.
 
 ### Hexadecimal
 
