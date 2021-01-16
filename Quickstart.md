@@ -1,3 +1,7 @@
+## Little Sound Dj Quickstart
+
+Cheat sheet for the absolute LSDj beginner. [Full manual here.](https://www.littlesounddj.com/lsd/latest/documentation/)
+
 ### Hexadecimal
 
 A–F represents values 10–15, while 0–9 represent their usual values. 
